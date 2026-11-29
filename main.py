@@ -16,3 +16,4 @@ def second(a):
 robot.drive(300, 0)
 wait(second(3))
 robot.stop()
+
