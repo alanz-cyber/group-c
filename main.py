@@ -77,7 +77,7 @@ def drive_x(distance):
     angle = 90 if distance > 0 else -90
     robot.turn(angle)
     robot.straight(abs(distance))
-    robot.turn(-angle) #comment
+    robot.turn(-angle) #comment update
 
 
 def deliver(target_x):
